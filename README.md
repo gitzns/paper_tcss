@@ -1,4 +1,23 @@
-# Shared reputation and adviser rankings under changing task demands
+# Team advice under shifting task demands
+
+## Current study · Revision 3
+
+**When Does Shared Reputation Improve Adviser Choice?**
+
+The latest study connects identifiability, direction error and the loss from having to issue common recommendations. It uses new and disjoint seed streams. All observations are synthetic.
+
+- [Download the complete R3 replication package](R3-Replication.zip) with Python source, environment versions, simulation outputs, tables, plotting code and numerical checks.
+- [Review the internal analysis plan](R3-PLAN.md) and inspect the [15 primary comparisons](R3-main.csv) or [10 changes relative to stable demand](R3-increment.csv).
+- [Read the data dictionary and reproduction instructions](R3-Guide.md). After extracting the zip, run the commands from that directory. R3 needs no code or data from the earlier release.
+
+Relative to pooled advice, the benefit of domain filtering shrank after a reversal. Relative to private learning it grew. A fixed three-round memory performed better than adaptive memory in the four sparse families. The result changed with degree in a controlled ring comparison. These findings concern the specified model, not an observed effect on human teams.
+
+The files named R3 refer to this revision. The unprefixed scripts and data below retain the [earlier release](https://github.com/gitzns/paper_tcss/tree/e0ec45bd88b30e641c4f2313011ec367fa779d16) for reproducibility. Do not mix releases.
+
+## Earlier study · Revision 2
+
+
+### Shared reputation and adviser rankings under changing task demands
 
 Reproduction materials for a computational study of domain information, network aggregation and memory. All data are synthetic. No human participants, model API, credentials, or external datasets are needed. This repository contains research materials only. It makes no claim of journal acceptance.
 
