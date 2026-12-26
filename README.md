@@ -9,6 +9,7 @@ The latest study connects identifiability, direction error and the loss from hav
 - [Download the complete R3 replication package](R3-Replication.zip) with Python source, environment versions, simulation outputs, tables, plotting code and numerical checks.
 - [Review the internal analysis plan](R3-PLAN.md) and inspect the [15 primary comparisons](R3-main.csv) or [10 changes relative to stable demand](R3-increment.csv).
 - [Read the data dictionary and reproduction instructions](R3-Guide.md). After extracting the zip, run the commands from that directory. R3 needs no code or data from the earlier release.
+- [Check the matched contrasts](R3-check-bridge.py) in Table VI and the finite-sample bounds in Section V-C. Run `python R3-check-bridge.py R3-Replication.zip` with NumPy installed, without unzipping the archive. The [matched table](R3-Table-VI.csv) is a descriptive analysis of the same published results. Its additional summaries were computed after the main comparisons. The archive is unchanged.
 
 Relative to pooled advice, the benefit of domain filtering shrank after a reversal. Relative to private learning it grew. A fixed three-round memory performed better than adaptive memory in the four sparse families. The result changed with degree in a controlled ring comparison. These findings concern the specified model, not an observed effect on human teams.
 
