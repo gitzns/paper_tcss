@@ -1,6 +1,6 @@
 # R3 replication guide
 
-This is the self-contained numerical supplement on adviser choice under shifting task demand. No network access, participant data, model APIs or credentials are used by the simulations. The random draws in R3 are disjoint from the previous study and its diagnostic audit. This is internal validation under the same model. PLAN.md is an internal prospective analysis note, not a public preregistration. OpenAI Codex assisted with design, derivations, implementation, execution, visualization, and documentation.
+This is the self-contained numerical supplement on adviser choice under shifting task demand. No network access, participant data, model APIs or credentials are used by the simulations. The random draws in R3 are disjoint from the previous study and its diagnostic audit. This is internal validation under the same model. PLAN.md is an internal prospective analysis note, not a public preregistration.
 
 ## Inspect the supplied results
 

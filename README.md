@@ -65,4 +65,4 @@ These commands write to results/ and figures/ and may overwrite regenerated outp
 
 In 512 held-out worlds per condition after a full step, the scaled domain filter gained 7.93–15.77 percentage points over the scaled pool and 2.43–6.70 over private learning. Against the selected three-round fixed half-life it lost on four sparse networks and gained on the complete graph. These comparisons describe simulated policies under specified observation constraints. They do not estimate an effect on human teams.
 
-OpenAI Codex assisted with code, experimental design, analysis and documentation. The simulations use numerical random draws throughout.
+The simulations use numerical random draws throughout.
